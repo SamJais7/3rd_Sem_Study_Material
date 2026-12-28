@@ -1,0 +1,25 @@
+Pgm. 1- Create a Student class containing roll number, name and marks. Serialize the object into a file and then deserialize it to display the information.
+Pgm. 2- Write a Java program using Graphics2D to draw: Line, Rectangle, Rounded rectangle, Circle, Ellipse, Arc.
+Pgm. 3 - Create a Java program to draw five interconnected rings similar to the Olympic-ring arrangement using Ellipse2D.
+Pgm.4 - Write a Java program loads phone no, ,name from a text file using hash table.
+
+Pgm. 5 :
+Create a calculator using JFrame, JTextField, and buttons for addition, subtraction, multiplication, and division.
+•	Handle button clicks using ActionListener.
+•	Display the result in a text field.
+•	Handle division by zero.
+Pgm. 6:
+Create a window that displays the following events in a text area:
+•	Mouse clicked
+•	Mouse pressed and released
+•	Mouse entered and exited
+•	Mouse moved and dragged
+Use MouseListener and MouseMotionListener.
+Pgm.7:
+Create a GUI with checkboxes for products such as a book, pen, notebook, and bag.
+•	Display the price of selected products.
+•	Calculate the total bill.
+•	Use ItemListener or ActionListener.
+Pgm.8:
+Display multiple-choice questions with radio buttons. Add Next, Previous, and Submit buttons. Calculate and display the final score.
+Concepts: JRadioButton, ButtonGroup, ActionListener, event-driven logic.
